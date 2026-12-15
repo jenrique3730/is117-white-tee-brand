@@ -1,91 +1,80 @@
 # Brand Studio decisions
 
-This is the durable agreement between the learner and agent. Keep it concise and update it only with agreed choices or actual evidence. `Not chosen yet` is a valid status. Persona cards are hypotheses unless supported by real research.
-
-[LEARNING.md](LEARNING.md) holds the short, reviewable record of learner explanations and help received. Keep the brand decisions and implementation evidence here; link rather than duplicate them.
+This file records the current proposal and implementation state. The learner confirmed the SIDEQUEST name and campus creative audience on Dec 15, 2026. Visual style and brand personality are AI proposals, not validated customer research. See [LEARNING.md](LEARNING.md) for the short learner evidence record.
 
 ## Current stage
 
-- Stage: Baseline ready to try; brand decisions pending.
-- Current feature: `BRAND-001` — first branded storefront and live style guide.
-- Status: Pending learner scope agreement.
-- Next small decision: Confirm the first slice after trying the neutral storefront.
+- Stage: SIDEQUEST name and campus creative audience confirmed; styling-led storefront and research record pushed to the draft PR; visitor test and human review pending.
+- Feature: `BRAND-001` — first branded storefront, paired hero studies, and live style guide.
+- GitHub repository: https://github.com/jenrique3730/is117-white-tee-brand
+- Issue: https://github.com/jenrique3730/is117-white-tee-brand/issues/1
+- Feature branch: `1-brand-001-first-branded-storefront-and-live-style-guide`
+- Pull request: Draft PR #2: https://github.com/jenrique3730/is117-white-tee-brand/pull/2. It is not merged; no human review yet. Formatting, lint, and seven server tests pass. Playwright cannot launch Chromium in this environment due to macOS Mach port permissions.
 
 ## Product boundary
 
-The product is the same white T-shirt throughout the comparison. The baseline offers a size selector and temporary demo bag. No real orders, payment, accounts, or persistence. Keep product facts stable between directions; do not add unsupported claims about materials, manufacturing, sustainability, fit, delivery, scarcity, reviews, or sales.
+The same plain white short-sleeved T-shirt illustration appears throughout. The starter specifies sizes S, M, L, XL and an illustrative $28 demo price. It supplies no verified fabric, fit, sourcing, sustainability, shipping, or production facts. The selector and temporary demo bag remain; no payment, checkout, accounts, or persistence are implemented.
 
-## Audience hypotheses
+## Audience hypotheses — primary learner-selected, not validated
 
-The primary need guides the page. Give the secondary card one contrasting need to check that same page; keep both cards brief.
+| Tiny card                      | Primary                                                                              | Secondary                                                                  |
+| ------------------------------ | ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
+| Person in a concrete situation | Campus creatives using a plain tee as a base for self-expression (learner-confirmed) | Student seeking a simple, no-fuss tee for class (comparison hypothesis)    |
+| Goal or meaning                | Use a plain tee as a base for self-expression (learner-confirmed)                    | Find a simple tee for class without styling effort (comparison hypothesis) |
+| Concern                        | Not chosen yet                                                                       | Not chosen yet                                                             |
+| What page should help decide   | Not chosen yet                                                                       | Not chosen yet                                                             |
+| Evidence                       | Learner-confirmed audience hypothesis; not validated with a visitor                  | Comparison hypothesis; not validated                                       |
 
-| Tiny card                             | Primary audience          | Secondary audience        |
-| ------------------------------------- | ------------------------- | ------------------------- |
-| Person in a concrete situation        | Not chosen yet            | Not chosen yet            |
-| Goal or meaning they seek             | Not chosen yet            | Not chosen yet            |
-| Concern before choosing               | Not chosen yet            | Not chosen yet            |
-| What the page should help them decide | Not chosen yet            | Not chosen yet            |
-| Evidence or assumption                | Assumption; not validated | Assumption; not validated |
+## Early brand brief — name learner-selected; other choices AI proposals
 
-## Early brand brief
+| Decision                  | Proposal                                                                                                                                                                                            |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Brand name                | SIDEQUEST (learner-confirmed)                                                                                                                                                                       |
+| One-sentence promise      | AI proposal pending learner choice                                                                                                                                                                  |
+| Archetype                 | Creator — brand character, not customer type                                                                                                                                                        |
+| Voice traits              | Playful, experimental, open (AI proposal)                                                                                                                                                           |
+| Example line              | “A plain starting point. Your styling, your direction.” (AI proposal)                                                                                                                               |
+| Predicted visitor benefit | A campus creative can see the plain shirt, available sizes, and a styling invitation without mistaking the mockup for a verified product offer. This is a design rationale, not a measured outcome. |
 
-| Decision                                 | Agreement      |
-| ---------------------------------------- | -------------- |
-| Brand name                               | Not chosen yet |
-| One-sentence promise                     | Not chosen yet |
-| Primary archetype: the brand's character | Not chosen yet |
-| Three voice traits                       | Not chosen yet |
-| One example line in this voice           | Not chosen yet |
-| Learner's predicted audience effect      | Not chosen yet |
+## Visual decision — AI proposal
 
-## Visual decision
+Shared preview offer:
 
-Compare two small hero previews before building the whole page. Hold the product, headline, supporting copy, and action identical. Use specific real design references and annotate visual choices, intended effect, and risk.
+- Headline: “A white tee. A clear point of view.”
+- Support: “One familiar piece, presented with intention. See what’s shown, choose a size, and decide if it belongs in your everyday uniform.”
+- Action: “Explore the T-shirt”
 
-A simple original SVG wordmark is enough. Show small-size and one-color presentations; they may use the same asset when it works.
+| Direction     | Reference and implementation                                                                                                                                                                            | Intended effect and risk                                                                                                                 |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Modernist     | V&A discussion of modernism and the functional, restrained Dell-Lampe Type K by Christian Dell (1929). Translated into an ordered grid, quiet rules, open space, sans-serif display, and a warm accent. | May support quick scanning for a student seeking a simple class basic. Risk: too restrained can feel clinical or generic.                |
+| Postmodernist | V&A discussion of postmodernism and the playful Super lamp by Martine Bedin for Memphis (1981). Translated into a shaped panel, oversized numeral, expressive serif, and warm contrast.                 | May feel expressive to someone who sees basics as a styling canvas. Risk: decoration can compete with the object or reduce scan clarity. |
 
-| Item                                              | Agreement or evidence |
-| ------------------------------------------------- | --------------------- |
-| Shared headline / support / action                | Not chosen yet        |
-| Modernist preview, reference, and annotations     | Not chosen yet        |
-| Postmodernist preview, reference, and annotations | Not chosen yet        |
-| Chosen direction and reason                       | Not chosen yet        |
-| Original SVG logo                                 | Not chosen yet        |
-| Monochrome and small-size variants                | Not chosen yet        |
-| Logo review at actual use size                    | Not checked yet       |
-| Shared palette, typography, spacing, and assets   | Not chosen yet        |
+References: [V&A — What was modernism?](https://www.vam.ac.uk/articles/what-was-modernism) and [V&A — What is postmodernism?](https://www.vam.ac.uk/articles/what-is-postmodernism). The research page treats the postmodernist study as the current styling-led proposal because the confirmed audience uses a plain tee for self-expression. It remains an untested design hypothesis.
 
-## Ethical persuasion
+Original logo: `public/assets/sidequest-logo.svg`, a custom SVG wordmark using `currentColor`; shown on the storefront and at small and one-color sizes in the style guide. Actual visitor review at intended size remains pending.
 
-Choose two applications that help the visitor make a voluntary, informed decision. Record their real implementation and mechanism rather than a principle name alone. Required size selection or validation alone does not establish consistency. Do not invent social proof, scarcity, authority, or product facts.
+Shared implementation: `public/styles.css` and the SVG asset are used by the storefront, style guide, and paired studies.
 
-| Principle      | Actual copy or interaction | Visitor benefit / factual support |
-| -------------- | -------------------------- | --------------------------------- |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
+## Ethical persuasion — AI proposal
 
-## BRAND-001 — first branded storefront and live style guide
+| Principle   | Actual implementation                                                                                           | Visitor benefit / factual support                                                                   |
+| ----------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Reciprocity | A free styling note: “Try it beneath an open overshirt, or let it stand alone.” No signup or purchase required. | Offers an immediate styling idea without an exchange; it makes no performance claim.                |
+| Unity       | “For people who dress by their own rules.”                                                                      | Invites self-identification without invented membership, customer counts, reviews, or endorsements. |
 
-**Scope:** turn the working neutral storefront into the chosen brand's first coherent page. Keep the existing size selector and demo bag usable. Do not add checkout or all future features.
+## Checks and observations
 
-Keep when:
+- Retailer observations were checked against the linked original UNIQLO, Nike, and Gymshark pages on Dec 15, 2026. These pages do not validate the audience assumption.
+- `npm run check`: formatting, lint, and 7 server tests pass; 10 Playwright tests fail to launch because macOS denies Chromium Mach port access.
+- The learner has not reported a visitor test, keyboard/mobile observation, or a keep/revise decision. GitHub Pages is not configured; the public deployment URL returns 404.
+- This evidence is not customer research, proof of conversion, or proof of full accessibility.
 
-- The learner has chosen the audience hypotheses, brief, visual direction, and logo; the page visibly expresses those choices.
-- Two annotated hero directions compare modernist/postmodernist thinking with the same content and real source links.
-- The selected SVG logo works at small size and in one color; the presentations may share one asset.
-- The storefront and live style guide share CSS variables, typography, components, and assets; they do not drift into separate identities.
-- Two ethical persuasion applications are visible and their claims are supportable.
-- Prepared checks pass, the agent has reviewed the slice and discussed one actual check, and the learner has reported a browser impression plus keyboard/mobile observations.
-- The issue, branch, commit, and PR explain this feature in the learner's repository; agreed decisions and actual evidence are saved here. The learner has approved keeping and merging the change, and the merge into `main` is verified. Publishing is a separate choice.
+## BRAND-001 evidence
 
-## Evidence
-
-Write a short result and link only evidence that exists. A passing browser check is evidence for its assertions, not customer research or proof of full accessibility.
-
-| Spec ID   | Files           | Issue / PR      | Actual checks and observations            |
-| --------- | --------------- | --------------- | ----------------------------------------- |
-| BRAND-001 | Not changed yet | Not created yet | Not run yet; learner observations pending |
+| Spec ID   | Files                                                                                                                                                            | Issue / PR                                                                                                                                              | Actual checks and observations                                                                                                                                                         |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| BRAND-001 | `public/index.html`, `public/research.html`, `public/styles.css`, `public/styleguide.html`, `public/explorations/index.html`, `public/assets/sidequest-logo.svg` | [Issue #1](https://github.com/jenrique3730/is117-white-tee-brand/issues/1); [draft PR #2](https://github.com/jenrique3730/is117-white-tee-brand/pull/2) | Research page and name update pushed on branch. Formatting, lint, and server tests pass; browser automation blocked by Chromium launch permission. Peer test and human review pending. |
 
 ## Later
 
-No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perhaps a brand story, a supported fit guide, or richer demo-bag behavior. Agree its scope and add one new spec ID at that time.
+No next feature selected. Complete learner review and a verified feature PR before treating BRAND-001 as kept.
